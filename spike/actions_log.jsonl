@@ -474,3 +474,7 @@
 {"ts":"2026-12-02T15:07:13+00:00","host_hint":"github-actions:Linux:GitHub Actions 1000000440","endpoint":"fixtures/?event=8","status":200,"bytes":25339,"ms":9}
 {"ts":"2026-12-02T15:07:13+00:00","host_hint":"github-actions:Linux:GitHub Actions 1000000440","endpoint":"entry/7630179/","status":200,"bytes":8507,"ms":182}
 {"ts":"2026-12-02T15:07:13+00:00","host_hint":"github-actions:Linux:GitHub Actions 1000000440","endpoint":"event/7/live/","status":200,"bytes":506212,"ms":10}
+{"ts":"2026-12-03T17:17:35+00:00","host_hint":"github-actions:Linux:GitHub Actions 1000000445","endpoint":"bootstrap-static/","status":200,"bytes":1816736,"ms":134}
+{"ts":"2026-12-03T17:17:35+00:00","host_hint":"github-actions:Linux:GitHub Actions 1000000445","endpoint":"fixtures/?event=8","status":200,"bytes":25339,"ms":10}
+{"ts":"2026-12-03T17:17:35+00:00","host_hint":"github-actions:Linux:GitHub Actions 1000000445","endpoint":"entry/7630179/","status":200,"bytes":8504,"ms":125}
+{"ts":"2026-12-03T17:17:35+00:00","host_hint":"github-actions:Linux:GitHub Actions 1000000445","endpoint":"event/7/live/","status":200,"bytes":506212,"ms":11}
